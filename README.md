@@ -8,6 +8,10 @@ An interactive 3D visualization of all 64 I Ching hexagrams, arranged on a spher
 
 [![Get it on Google Play](https://img.shields.io/badge/Google%20Play-I%20Ching%20Sphere-3DDC84?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.ichingsphere.app)
 
+## Demo
+
+https://github.com/jzh119/i-ching-sphere-showcase/raw/main/videos/01-intro.mp4
+
 ---
 
 ## The idea
@@ -42,6 +46,12 @@ Plus **Plum Blossom divination** (干支年 + 农历月日 + 12 时辰) and **ra
 ![Random casting with real-time parameter](screenshots/04-random-casting.png)
 
 ![All five relation layers displayed](screenshots/05-all-relations.png)
+
+### More demos
+
+https://github.com/jzh119/i-ching-sphere-showcase/raw/main/videos/02-detail.mp4
+
+https://github.com/jzh119/i-ching-sphere-showcase/raw/main/videos/03-relations.mp4
 
 ## Install
 
